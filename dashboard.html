@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Dashboard - Discipline Mode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>DISCIPLINE MODE</h1>
+    <p id="welcomeText">Loading...</p>
+  </header>
+
+<main>
+  <section class="tracker-box">
+    <h2 id="stageTitle">Stage 1 · Habit Builder</h2>
+    <div id="dayInfo"></div>
+    <div id="habitsList"></div>
+    <button id="checkInBtn">Mark Today's Rise</button>
+    <p id="motivationText"></p>
+  </section>
+
+  <section class="tracker-box">
+    <h3>Your 21 Days</h3>
+    <div id="daysGrid" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;"></div>
+  </section>
+</main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
