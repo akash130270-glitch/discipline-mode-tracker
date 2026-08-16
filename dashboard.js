@@ -11,7 +11,7 @@ let currentUser = null;
 
 async function loadUserData() {
   try {
-    const response = await fetch('http://localhost:5000/api/user/me', {
+    const response = await fetch('https:/discipline-mode-tracker.onrender.com/api/user/me', {
       headers: { 'Authorization': `Bearer ${token}` }
     });
     const data = await response.json();
@@ -99,7 +99,7 @@ document.getElementById('checkInBtn').addEventListener('click', async () => {
   const dayNumber = currentUser.stage1.currentDay;
 
   try {
-    const response = await fetch(`http://localhost:5000/api/user/checkin/${dayNumber}`, {
+    const response = await fetch(`https:/discipline-mode-tracker.onrender.com/api/user/checkin/${dayNumber}`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
